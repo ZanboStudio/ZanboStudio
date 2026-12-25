@@ -1,16 +1,33 @@
-## Hi there 👋
+# Zanbo Studio
 
-<!--
-**ZanboStudio/ZanboStudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Sua marca com a sua cara, na internet.**
 
-Here are some ideas to get you started:
+Sites, aplicativos e sistemas sob medida para empresas e profissionais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu faço
+
+**Sites**
+- Landing pages, sites one page e institucionais
+- Portfólios, cardápios e cartões digitais
+
+**Aplicativos e sistemas**
+- Aplicativos para a rotina de empresas
+- Sistemas web personalizados
+
+## Como eu trabalho
+
+- Código sob medida
+- Design responsivo: celular e computador
+- Atendimento direto comigo, do primeiro contato à entrega
+
+## Quem está por trás
+
+Sou Cristian Bozan, criador da Zanbo Studio. Atendo presencialmente em Florianópolis e região, e online em todo o Brasil.
+
+## Contato
+
+- Site: [zanbostudio.com.br](https://zanbostudio.com.br)
+- WhatsApp: [(48) 99605-7725](https://wa.me/5548996057725)
+- Instagram: [@zanbostudio](https://www.instagram.com/zanbostudio)
+- LinkedIn: [Cristian Bozan](https://www.linkedin.com/in/cristianbozan91)
+- E-mail: [zanbo.contato@gmail.com](mailto:zanbo.contato@gmail.com)
